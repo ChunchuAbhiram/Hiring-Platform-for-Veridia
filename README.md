@@ -1,2 +1,18 @@
-# Hiring-Platform-for-Veridia
-A Full-Stack Working Hiring Platform with both Frontend and Backend functionality
+# Server (Express)
+
+## Env
+
+Copy `.env.example` to `.env` and configure:
+
+- `MONGODB_URI`
+- `JWT_SECRET`
+- `ADMIN_EMAIL` / `ADMIN_PASSWORD` (admin seed)
+- SMTP variables (optional)
+
+## Run
+
+```bash
+npm install
+npm run dev
+```
+
